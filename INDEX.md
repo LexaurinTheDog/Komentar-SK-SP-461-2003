@@ -1,0 +1,23 @@
+# INDEX — Komentár k zákonu č. 461/2003 Z. z., o sociálnom poistení
+
+- [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 461/2003 Z. z., o sociálnom poistení
+- [01-chapter.md](01-chapter.md) — Základné ustanovenia, sociálne poistenie, poistný vzťah (§ 1 – § 29)
+- [02-chapter.md](02-chapter.md) — Nemocenské dávky (§ 30 – § 58)
+- [03-chapter.md](03-chapter.md) — Dôchodkové dávky (§ 60 – § 82b)
+- [04-chapter.md](04-chapter.md) — Úrazové dávky, Dávka garančného poistenia, Dávka v nezamestnanosti (§ 83 – § 108)
+- [05-chapter.md](05-chapter.md) — Spoločné ustanovenia o dávkach, poistenie a poistné (§ 109 – § 127)
+- [06-chapter.md](06-chapter.md) — Poistné na sociálne poistenie (§ 128 – § 152a)
+- [07-chapter.md](07-chapter.md) — Lekárska posudková činnosť, Hospodárenie Sociálnej poisťovne (§ 153 – § 171)
+- [08-chapter.md](08-chapter.md) — Konanie vo veciach sociálneho poistenia, I. (§ 172 – § 198)
+- [09-chapter.md](09-chapter.md) — Konanie vo veciach sociálneho poistenia, II. (§ 199 – § 225)
+- [10-chapter.md](10-chapter.md) — Konanie vo veciach vymáhania pohľadávok, Práva a povinnosti (§ 225a – § 235)
+- [11-chapter.md](11-chapter.md) — Zodpovednosť, pokuty a penále, Kontrolná činnosť, Dozor štátu (§ 236 – § 248)
+- [12-chapter.md](12-chapter.md) — Prechodné ustanovenia, I. (§ 249 – § 274)
+- [13-chapter.md](13-chapter.md) — Prechodné ustanovenia, II. (§ 274a – § 293a)
+- [14-chapter.md](14-chapter.md) — Prechodné ustanovenia, III. (§ 293b – § 293ac)
+- [15-chapter.md](15-chapter.md) — Prechodné ustanovenia, IV. (§ 293ad – § 293be)
+- [16-chapter.md](16-chapter.md) — Prechodné ustanovenia, V. (§ 293bf – § 293cg)
+- [17-chapter.md](17-chapter.md) — Prechodné ustanovenia, VI. (§ 293ch – § 293dj)
+- [18-chapter.md](18-chapter.md) — Prechodné ustanovenia, VII. (§ 293dk – § 293el)
+- [19-chapter.md](19-chapter.md) — Prechodné ustanovenia, VIII. (§ 293em – § 293fn)
+- [20-chapter.md](20-chapter.md) — Prechodné ustanovenia, IX. a Záverečné ustanovenia (§ 293fo – § 295)
