@@ -1220,3 +1220,69 @@ Druhú skupinu (body 8, 13) tvoria samostatné predpisy upravujúce náhradu za 
 
 Ako celok je § 294 typickým príkladom komplexnej rekodifikácie práva: namiesto postupného novelizovania roztriešteného súboru desiatok predpisov zákonodarca zvolil ich úplné nahradenie jediným, systematicky usporiadaným kódexom sociálneho poistenia — čo si vyžiadalo explicitné vymenovanie a zrušenie každého z nahrádzaných predpisov, aby nedošlo k pochybnostiam o tom, ktoré staré právne úpravy zostávajú (respektíve nezostávajú) súčasťou právneho poriadku popri novom zákone.
 
+---
+
+### § 294aa — Zrušenie zákona o vianočnom príspevku
+
+> **§ 294aa**
+>
+> *Zrušuje sa zákon č. 592/2006 Z. z. o poskytovaní vianočného príspevku niektorým poberateľom dôchodku a o doplnení niektorých zákonov v znení zákona č. 555/2007 Z. z., zákona č. 463/2008 Z. z., zákona č. 242/2011 Z. z., zákona č. 338/2013 Z. z., zákona č. 240/2014 Z. z., zákona č. 140/2015 Z. z., zákona č. 242/2015 Z. z., zákona č. 287/2016 Z. z., zákona č. 266/2017 Z. z., zákona č. 289/2018 Z. z. a zákona č. 222/2019 Z. z.*
+
+**Výklad:**
+
+Ide o samostatné, neskôr (dodatočne k pôvodnému § 294) doplnené zrušovacie ustanovenie, ktoré ruší samostatný zákon č. 592/2006 Z. z. o poskytovaní vianočného príspevku niektorým poberateľom dôchodku, vrátane celej jeho následnej novelizačnej histórie (jedenásť noviel v rokoch 2007 až 2019). Vianočný príspevok bol samostatnou, mimoriadnou jednorazovou dávkou vyplácanou nízkopríjmovým poberateľom dôchodku ku koncu kalendárneho roka; jeho zrušenie ako samostatného právneho inštitútu súvisí s jeho nahradením alebo zlúčením s iným mechanizmom mimoriadnej podpory poberateľov dôchodkov priamo v rámci tohto zákona (typicky v súvislosti so zavedením a systematickým zaradením 13. dôchodku — pozri aj § 294ac nižšie a § 293gh vyššie).
+
+---
+
+### § 294ab — Zrušenie opatrenia o náležitostiach informácie o stave individuálneho účtu poistenca
+
+> **§ 294ab**
+>
+> *Zrušuje sa opatrenie Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 157/2004 Z. z., ktorým sa ustanovujú náležitosti informácie o stave individuálneho účtu poistenca a náležitosti informácie o zmenách stavu individuálneho účtu poistenca v znení opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 372/2005 Z. z.*
+
+**Výklad:**
+
+Ďalšie samostatne doplnené zrušovacie ustanovenie, ktoré ruší vykonávacie opatrenie Ministerstva práce, sociálnych vecí a rodiny SR upravujúce technické náležitosti informácie o stave (a o zmenách stavu) individuálneho účtu poistenca — teda administratívny predpis súvisiaci s vedením evidencie poistencov v systéme starobného dôchodkového sporenia (II. piliera). Jeho zrušenie súvisí so zmenou spôsobu vedenia alebo informovania o individuálnom účte poistenca, pravdepodobne v dôsledku digitalizácie alebo inej systémovej zmeny, ktorá obsah predchádzajúceho vykonávacieho opatrenia nahradila priamo v texte zákona alebo v inom nadväzujúcom predpise.
+
+---
+
+### § 294ac — Zrušenie zákona o 13. dôchodku
+
+> **§ 294ac**
+>
+> *Zrušuje sa zákon č. 296/2020 Z. z. o 13. dôchodku a o zmene a doplnení niektorých zákonov v znení zákona č. 171/2022 Z. z., zákona č. 356/2022 Z. z., zákona č. 399/2022 Z. z. a zákona č. 443/2023 Z. z.*
+
+**Výklad:**
+
+Ruší samostatný zákon č. 296/2020 Z. z. o 13. dôchodku, vrátane jeho štyroch noviel z rokov 2022 a 2023. Toto zrušenie priamo súvisí s § 293gh a § 293gja vyššie v tejto kapitole, ktoré riešia prechod úpravy 13. dôchodku zo samostatného zákona priamo do systematiky zákona o sociálnom poistení (do § 77b a nadväzujúcich ustanovení) — ide teda o legislatívno-technické zjednotenie predtým samostatne upraveného inštitútu do jedného kódexu, obdobne ako pri pôvodnej veľkej rekodifikácii vykonanej samotným § 294 k roku 2004.
+
+---
+
+### § 294a — Transpozičná klauzula
+
+> **§ 294a**
+>
+> *Týmto zákonom sa preberajú právne záväzné akty Európskej únie uvedené v prílohe č. 5.*
+
+**Výklad:**
+
+Ide o štandardnú transpozičnú (notifikačnú) klauzulu, akou slovenský zákonodarca pri každom zákone transponujúcom právo Európskej únie deklaruje, ktoré právne záväzné akty EÚ (smernice, prípadne iné akty vyžadujúce vnútroštátne vykonávacie opatrenia) sa daným zákonom preberajú do vnútroštátneho práva. Konkrétny zoznam transponovaných aktov je vymenovaný v prílohe č. 5 zákona (ktorá nie je súčasťou tejto kapitoly, keďže prílohy sa systematicky nachádzajú mimo hlavného textu paragrafového znenia). Táto klauzula má najmä deklaratórny a notifikačný význam — slúži na splnenie povinnosti členského štátu informovať Európsku komisiu o vykonaní transpozičnej povinnosti a uľahčuje výklad dotknutých ustanovení zákona v súlade s právom EÚ (eurokonformný výklad).
+
+---
+
+### § 295 — Účinnosť
+
+> **§ 295**
+>
+> *Účinnosť*
+>
+> *Tento zákon nadobúda účinnosť 1. januára 2004 okrem § 122 ods. 4 až 6, § 123 ods. 3 až 5, § 272 ods. 7, § 286 ods. 2, § 291 ods. 3 a 4 a § 293, ktoré nadobúdajú účinnosť dňom vyhlásenia, § 120 ods. 4, ktorý nadobúda účinnosť dňom nadobudnutia platnosti zmluvy o pristúpení Slovenskej republiky k Európskej únii.*
+
+**Výklad:**
+
+Záverečné ustanovenie celého zákona určuje jeho účinnosť: základný deň účinnosti je 1. január 2004, čo je dátum, ku ktorému § 294 zrušil celý predchádzajúci roztrieštený systém predpisov sociálneho zabezpečenia a nemocenského poistenia a ktorý sa ako referenčný dátum ("v znení účinnom do/od 1. januára 2004" a nadväzne pri každej ďalšej novele) objavuje vo všetkých doteraz preberaných prechodných ustanoveniach zákona.
+
+Zákon zároveň ustanovuje dve výnimky z tohto jednotného dátumu účinnosti. Po prvé, vymedzená skupina ustanovení (§ 122 ods. 4 až 6, § 123 ods. 3 až 5, § 272 ods. 7, § 286 ods. 2, § 291 ods. 3 a 4 a § 293) nadobudla účinnosť už dňom vyhlásenia zákona v Zbierke zákonov — teda skôr než samotný zákon ako celok — čo je typické pre ustanovenia technickej alebo prípravnej povahy (napríklad splnomocnenia na vydanie vykonávacích predpisov alebo prechodné organizačné opatrenia), ktoré musia byť funkčné ešte pred nábehom hlavnej účinnosti zákona, aby sa na 1. január 2004 mohol zákon plynule aplikovať.
+
+Po druhé, § 120 ods. 4 nadobudol účinnosť až dňom nadobudnutia platnosti zmluvy o pristúpení Slovenskej republiky k Európskej únii (teda 1. mája 2004) — ide o ustanovenie, ktorého obsah bol vecne naviazaný na členstvo Slovenska v EÚ a nemohol nadobudnúť účinnosť skôr, než sa Slovenská republika stala členským štátom. Text zákona v Zbierke zákonov za samotným ustanovením o účinnosti uvádza už len podpisy Pavla Hrušovského (predsedu Národnej rady Slovenskej republiky) a Mikuláša Dzurindu (predsedu vlády Slovenskej republiky) ako ústavný záznam o vyhlásení zákona — tento podpisový blok už nie je súčasťou normatívneho textu § 295 a v tejto komentárovej kapitole sa preto necituje doslovne, len sa naň na záver upozorňuje.
+
