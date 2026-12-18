@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 461/2003 Z. z., o sociálnom poistení
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 461/2003 Z. z., o sociálnom poistení
 - [01-chapter.md](01-chapter.md) — Základné ustanovenia, sociálne poistenie, poistný vzťah (§ 1 – § 29)
 - [02-chapter.md](02-chapter.md) — Nemocenské dávky (§ 30 – § 58)
