@@ -389,6 +389,11 @@ Toto ustanovenie zabezpečuje plynulý prechod dávky: predčasný starobný dô
 >
 > *(2) Fyzická osoba má nárok na invalidný dôchodok aj vtedy, ak sa stala invalidnou v období, v ktorom je nezaopatreným dieťaťom a má na území Slovenskej republiky trvalý pobyt. Nárok na invalidný dôchodok tejto fyzickej osobe vzniká najskôr odo dňa dovŕšenia 18 rokov veku. Nárok na invalidný dôchodok má aj fyzická osoba, ktorá sa stala invalidnou počas doktorandského štúdia v dennej forme, nedovŕšila 26 rokov veku a má na území Slovenskej republiky trvalý pobyt.*
 
+**Judikatúra (z miestnych zdrojov) — § 70**
+
+- <a name="jud-sk-160771"></a>*NS SR* [9So/155/2014](https://www.nsud.sk/data/att/a0f/602864.b5da13.pdf#page=3) — 2016-03-30, PDF, s. 3 · [karta rozhodnutia](judikatura/NS-SR-9So-155-2014.md)
+  > „Odvolací súd považuje za potrebné zdôrazniť, že čiastočný invalidný dôchodok, priznaný podľa zákona č. 100/1988 Zb. nemožno stotožňovať s invalidným dôchodkom, na ktorý vznikol nárok podľa § 70 zákona č.461/2003 Z.z. o sociálnom poistení.“
+
 **Výklad:**
 
 Nárok na invalidný dôchodok predpokladá súčasné splnenie troch podmienok: vznik invalidity, dosiahnutie zákonom požadovaného počtu rokov poistenia podľa veku poistenca (§ 72) a negatívnu podmienku, že poistenec ešte nesplnil podmienky na starobný dôchodok, resp. mu nebol priznaný predčasný starobný dôchodok – invalidný dôchodok je teda subsidiárny voči starobným dávkam.
