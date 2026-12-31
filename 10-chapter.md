@@ -692,6 +692,10 @@ Ustanovenie upravuje rozsiahly katalóg povinností zamestnávateľa, ktorý je 
 
 Rozsah povinností zahŕňa jednak jednorazové administratívne úkony spojené so vznikom a zánikom pracovnoprávneho vzťahu, jednak priebežné oznamovanie skutočností rozhodujúcich pre výpočet poistného a dávok počas trvania poistenia (zmeny vymeriavacieho základu, prerušenia poistenia, čerpanie materskej a rodičovskej dovolenky), a napokon súčinnosť pri kontrole a vymáhaní (napríklad ako platiteľ mzdy pri zrážkach podľa § 225h a nasl.). Vzhľadom na rozsah tohto ustanovenia (150 riadkov zdrojového textu) predstavuje spolu s § 233 jadro administratívnej záťaže, ktorú zákon prenáša na zamestnávateľov ako nevyhnutný predpoklad fungovania priebežného poistného systému.
 
+**Prihlásenie zamestnanca a začatie kontroly.** Pri inšpekcii vo februári 2011 správne orgány overovali dátum prihlásenia zamestnanca podľa evidenčného a registračného listu. Podľa vtedajšieho § 231 ods. 1 písm. b) prvého bodu ho mal zamestnávateľ prihlásiť najneskôr pred začatím výkonu činnosti. Najvyšší súd samostatne posúdil aj význam začatia kontroly podľa neskoršieho znenia zákona o nelegálnej práci. Zamestnávateľ splnil povinnosť až v deň začatia inšpekcie.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
+
 ### § 231a
 
 > **§ 231a**

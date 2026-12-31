@@ -498,6 +498,10 @@ Odsek 3 rieši osobitnú situáciu prechodu bývalých príslušníkov ozbrojen�
 
 Lehota na tento prevod je pomerne krátka – 30 dní odo dňa doručenia žiadosti Sociálnej poisťovne – čo má zabezpečiť, aby sa dotknutej osobe zbytočne nepredlžovalo konanie o priznaní dávky zo systému sociálneho poistenia z dôvodu prieťahov pri medziinštitucionálnom prevode finančných prostriedkov.
 
+**Nedoplatok spoločnosti a odsúdenie jej štatutárnej zástupkyne.** Najvyšší súd vyvodil nárok na poistné priamo z odsekov 1 a 2 a odlíšil ho od nároku na náhradu škody spôsobenej trestným činom. Hoci konateľka niesla trestnú zodpovednosť za neodvedenie a nezaplatenie poistného, dlžníkom zostala spoločnosť. Príkaz zaplatiť jej dlh v skúšobnej dobe preto súd považoval za chybný.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [3Tdo/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138948), ECLI:SK:NSSR:2018:4214010220.1.*
+
 ### § 142 — Platenie poistného
 
 > **§ 142**

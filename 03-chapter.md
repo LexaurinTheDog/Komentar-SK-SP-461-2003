@@ -394,6 +394,8 @@ Toto ustanovenie zabezpečuje plynulý prechod dávky: predčasný starobný dô
 - <a name="jud-sk-160771"></a>*NS SR* [9So/155/2014](https://www.nsud.sk/data/att/a0f/602864.b5da13.pdf#page=3) — 2016-03-30, PDF, s. 3 · [karta rozhodnutia](judikatura/NS-SR-9So-155-2014.md)
   > „Odvolací súd považuje za potrebné zdôrazniť, že čiastočný invalidný dôchodok, priznaný podľa zákona č. 100/1988 Zb. nemožno stotožňovať s invalidným dôchodkom, na ktorý vznikol nárok podľa § 70 zákona č.461/2003 Z.z. o sociálnom poistení.“
 
+  **Dve právne úpravy invalidného dôchodku.** Poistenec poberal čiastočný invalidný dôchodok priznaný podľa zákona č. 100/1988 Zb. Pri neskoršom posúdení bol zároveň uznaný za invalidného podľa zákona č. 461/2003 Z. z. Odvolací súd odlíšil staršiu dávku od nároku podľa § 70 zákona o sociálnom poistení a poukázal na rozdielne spôsoby výpočtu. Samotné porovnanie súm podľa neho neumožňovalo posúdiť správnosť rozdielnych výpočtov. Pri súbehu nárokov na výplatu však podľa opisu súdu Sociálna poisťovňa rozhodla podľa § 263a ods. 5 o zániku nároku na nižší čiastočný invalidný dôchodok. [S. 3–4](https://www.nsud.sk/data/att/a0f/602864.b5da13.pdf#page=3) [Slov-Lex k 13. 2. 2013](https://www.slov-lex.sk/static/SK/ZZ/2003/461/20130101.html)
+
 **Výklad:**
 
 Nárok na invalidný dôchodok predpokladá súčasné splnenie troch podmienok: vznik invalidity, dosiahnutie zákonom požadovaného počtu rokov poistenia podľa veku poistenca (§ 72) a negatívnu podmienku, že poistenec ešte nesplnil podmienky na starobný dôchodok, resp. mu nebol priznaný predčasný starobný dôchodok – invalidný dôchodok je teda subsidiárny voči starobným dávkam.
